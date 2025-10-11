@@ -4,95 +4,201 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fast Food Street</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <style>
+        .restaurante-card {
+            min-height: 250px; /* Altura mínima para que las tarjetas se vean más uniformes */
+        }
+        .main-image {
+            width: 100%;
+            height: 300px;
+            object-fit: cover; /* Asegura que la imagen cubra el área sin distorsión */
+        }
+    </style>
 </head>
 <body>
-    <header>
-        <h1>Fast Food Street</h1>
-        <p>Una calle llena de restaurantes, elige el tuyo y dsifruta!</p>
+    
+    <div class="container-fluid p-0">
+        <div class="row">
+            <div class="col-12">
+                <img src="https://img.freepik.com/foto-gratis/vista-arriba-mesa-llena-comida_23-2149209253.jpg?semt=ais_hybrid&w=740&q=80" class="img-fluid main-image" alt="Mesa llena de variedad de comida rápida">
+            </div>
+        </div>
+    </div>
+    
+    <header class="bg-dark text-white p-3">
+        <div class="container">
+            <h1 class="display-4">Fast Food Street</h1>
+            <p class="lead">Una calle llena de restaurantes, elige el tuyo y ¡disfruta!</p>
+        </div>
     </header>
-    <nav>
-        <ul>
-            <li><a href="#inicio">Inicio</a></li>
-            <li><a href="#restaurantes">Locales</a></li>
-            <li><a href="#ubicacion">Ubicación</a></li>
-            <li><a href="#contacto">Contacto</a></li>
-        </ul>
+    
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+        <div class="container">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#lista-restaurantes">Lista de Locales</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#restaurantes">Menús</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#cuestionario">Votación</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#ubicacion">Ubicación</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
     </nav>
-    <main class="contenedor">
-        <section id="inicio">
-            <h2>Bienvenidos a Fast Food Street</h2>
+    
+    <main class="container my-5">
+        
+        <section id="inicio" class="mb-5 p-4 bg-light rounded shadow-sm">
+            <h2 class="text-primary">Bienvenidos a Fast Food Street</h2>
             <p>Explora la diversidad culinaria que hemos reunido para ti. Desde los clásicos colombianos hasta los sabores más exóticos de Asia, ¡tenemos algo para cada paladar!</p>
-            <p><strong>¡Cinco opciones, cinco experiencias inolvidables!</strong></p>
+            <p class="fw-bold">¡Cinco opciones, cinco experiencias inolvidables! 🍔🍟🌮🍜🍲</p>
         </section>
-        <hr>
+        
+        <section id="lista-restaurantes" class="mb-5">
+            <h2 class="mb-3 text-secondary">Nuestros Restaurantes</h2>
+            <div class="list-group">
+                <a href="#Valhalla" class="list-group-item list-group-item-action">Valhalla</a>
+                <a href="#SalchiMonster" class="list-group-item list-group-item-action">SalchiMonster</a>
+                <a href="#DonBenitez" class="list-group-item list-group-item-action">Don Benitez</a>
+                <a href="#RamenTonkatsu" class="list-group-item list-group-item-action">Ramen & Tonkatsu</a>
+                <a href="#LaFondaPaisa" class="list-group-item list-group-item-action">La Fonda Paisa</a>
+            </div>
+        </section>
+        
+        <hr class="my-5">
+        
         <section id="restaurantes">
-            <h2>Nuestros Locales</h2>
-            <article class="restaurante">
-                <h3>Valhalla</h3>
-                <p><strong>Especialidad:</strong> Las mejores hamburguesas artesanales de la ciudad. Carne premium y aderezos únicos.</p>
-                <ul>
-                    <li>Plato Estrella: Hamburguesa Odin.</li>
-                    <li>Precio: $36.000 COP.</li>
-                </ul>
-                <a href="#">Ver Menú Completo</a>
-            </article>
-            <article class="restaurante">
-                <h3>SalchiMonster</h3>
-                <p><strong>Especialidad:</strong> Variaciones épicas de la clásica salchipapa. Con untoque de sabor nacional unico.</p>
-                <ul>
-                    <li>Plato Recomendado: La de Siempre.</li>
-                    <li>Rango de Precio: $43.400 COP.</li>
-                </ul>
-                <a href="#">Ver Menú</a>
-            </article>
-            <article class="restaurante">
-                <h3>Don Benitez</h3>
-                <p><strong>Especialidad:</strong> Comida mexicana de la mejor calidad, entrele mi cuate!.</p>
-                <ul>
-                    <li>Plato Estrella: Chimichangas de Res bañadas en queso monterrey.</li>
-                    <li>Rango de Precio: $$38.000 COP</li>
-                </ul>
-                <a href="#">Ver Menú</a>
-            </article>
-
-            <article class="restaurante">
-                <h3>Ramen & Tonkatsu</h3>
-                <p><strong>Especialidad:</strong> Konichiwa, aqui econtraras la mejor comida japonesa de la ciudad.</p>
-                <ul>
-                    <li>Plato Estrella: Tonkotsu Ramen Clásico.</li>
-                    <li>Rango de Precio: $$$28.000 COP</li>
-                </ul>
-                <a href="#">Ver Menú</a>
-            </article>
-            <article class="restaurante">
-                <h3>La Fonda Paisa</h3>
-                <p><strong>Especialidad:</strong> Auténtica cocina colombiana. Bandeja paisa, ajiaco y todo el sabor de nuestra tierra. Entre pues mijo!</p>
-                <ul>
-                    <li>Plato Estrella: Bandeja Paisa Completa.</li>
-                    <li>Rango de Precio: $$30.000 COP</li>
-                </ul>
-                <a href="#">Ver menú</a>
-            </article>
-
+            <h2 class="text-success mb-4">Menú de Locales</h2>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                
+                <div class="col">
+                    <article class="card h-100 shadow-sm restaurante-card" id="Valhalla">
+                        <div class="card-body">
+                            <h3 class="card-title text-danger">Valhalla</h3>
+                            <p class="card-text"><strong>Especialidad:</strong> Las mejores hamburguesas artesanales de la ciudad. Carne premium y aderezos únicos.</p>
+                            <ul class="list-group list-group-flush mb-3">
+                                <li class="list-group-item">Plato Estrella: Hamburguesa Odin.</li>
+                                <li class="list-group-item">Precio: <span class="badge bg-info text-dark">$36.000 COP</span></li>
+                            </ul>
+                            <a href="https://www.instagram.com/valhallaexperienciavikinga/?hl=es-la" target="_blank" class="btn btn-warning">Ver Menú Completo</a>
+                        </div>
+                    </article>
+                </div>
+                
+                <div class="col">
+                    <article class="card h-100 shadow-sm restaurante-card" id="SalchiMonster">
+                        <div class="card-body">
+                            <h3 class="card-title text-danger">SalchiMonster</h3>
+                            <p class="card-text"><strong>Especialidad:</strong> Variaciones épicas de la clásica salchipapa. Con un toque de sabor nacional único.</p>
+                            <ul class="list-group list-group-flush mb-3">
+                                <li class="list-group-item">Plato Recomendado: La de Siempre.</li>
+                                <li class="list-group-item">Rango de Precio: <span class="badge bg-info text-dark">$43.400 COP</span></li>
+                            </ul>
+                            <a href="https://www.salchimonster.com/menu" target="_blank" class="btn btn-warning">Ver Menú</a>
+                        </div>
+                    </article>
+                </div>
+                
+                <div class="col">
+                    <article class="card h-100 shadow-sm restaurante-card" id="DonBenitez">
+                        <div class="card-body">
+                            <h3 class="card-title text-danger">Don Benitez</h3>
+                            <p class="card-text"><strong>Especialidad:</strong> Comida mexicana de la mejor calidad, ¡entrele mi cuate! 🇲🇽.</p>
+                            <ul class="list-group list-group-flush mb-3">
+                                <li class="list-group-item">Plato Estrella: Chimichangas de Res bañadas en queso monterrey.</li>
+                                <li class="list-group-item">Rango de Precio: <span class="badge bg-info text-dark">$38.000 COP</span> <small>(Se eliminaron los '$' extra)</small></li>
+                            </ul>
+                            <a href="https://donbenitez.com" target="_blank" class="btn btn-warning">Ver Menú</a>
+                        </div>
+                    </article>
+                </div>
+                
+                <div class="col">
+                    <article class="card h-100 shadow-sm restaurante-card" id="RamenTonkatsu">
+                        <div class="card-body">
+                            <h3 class="card-title text-danger">Ramen & Tonkatsu</h3>
+                            <p class="card-text"><strong>Especialidad:</strong> Konichiwa, aquí encontrarás la mejor comida japonesa de la ciudad 🍜.</p>
+                            <ul class="list-group list-group-flush mb-3">
+                                <li class="list-group-item">Plato Estrella: Tonkotsu Ramen Clásico.</li>
+                                <li class="list-group-item">Rango de Precio: <span class="badge bg-info text-dark">$28.000 COP</span> <small>(Se eliminaron los '$' extra)</small></li>
+                            </ul>
+                            <a href="https://www.instagram.com/ramenykatsu/" target="_blank" class="btn btn-warning">Ver Menú</a>
+                        </div>
+                    </article>
+                </div>
+                
+                <div class="col">
+                    <article class="card h-100 shadow-sm restaurante-card" id="LaFondaPaisa">
+                        <div class="card-body">
+                            <h3 class="card-title text-danger">La Fonda Paisa</h3>
+                            <p class="card-text"><strong>Especialidad:</strong> Auténtica cocina colombiana. Bandeja paisa, ajiaco y todo el sabor de nuestra tierra. ¡Entre pues mijo! 🇨🇴</p>
+                            <ul class="list-group list-group-flush mb-3">
+                                <li class="list-group-item">Plato Estrella: Bandeja Paisa Completa.</li>
+                                <li class="list-group-item">Rango de Precio: <span class="badge bg-info text-dark">$30.000 COP</span> <small>(Se eliminaron los '$' extra)</small></li>
+                            </ul>
+                            <a href="https://www.instagram.com/lafondapaisacl/?hl=es" target="_blank" class="btn btn-warning">Ver menú</a>
+                        </div>
+                    </article>
+                </div>
+                
+            </div>
         </section>
 
-        <hr>
-
-        <section id="ubicacion">
-            <h2>📍 Ubicación y Horarios</h2>
-            <p><strong>Dirección:</strong> Avenida Principal #123 - 45, Bogotá</p>
-            <p><strong>Horario:</strong> Abierto de Lunes a Domingo, de 11:00 AM a 10:00 PM.</p>
-            <div style="height: 300px; background-color: #eee; text-align: center; line-height: 300px;">
-                [ESPACIO PARA MAPA DE GOOGLE]
+        <hr class="my-5"> 
+        
+        <section id="cuestionario" class="mb-5 p-4 bg-light rounded shadow">
+            <h2 class="text-primary mb-3">Encuesta: ¿Cuál es tu favorito?</h2>
+            <p>Ayúdanos a saber cuál es el restaurante más popular de la calle.</p>
+            <form>
+                <fieldset>
+                    <legend class="h5">Selecciona el restaurante que más te gusta:</legend>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="restauranteFavorito" id="radioValhalla" value="Valhalla">
+                        <label class="form-check-label" for="radioValhalla">Valhalla (Hamburguesas)</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="restauranteFavorito" id="radioSalchiMonster" value="SalchiMonster">
+                        <label class="form-check-label" for="radioSalchiMonster">SalchiMonster (Salchipapa)</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="restauranteFavorito" id="radioDonBenitez" value="Don Benitez">
+                        <label class="form-check-label" for="radioDonBenitez">Don Benitez (Mexicana)</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="restauranteFavorito" id="radioRamen" value="Ramen & Tonkatsu">
+                        <label class="form-check-label" for="radioRamen">Ramen & Tonkatsu (Japonesa)</label>
+                    </div>
+                    <div class="form-check mb-3">
+                        <input class="form-check-input" type="radio" name="restauranteFavorito" id="radioFonda" value="La Fonda Paisa">
+                        <label class="form-check-label" for="radioFonda">La Fonda Paisa (Colombiana)</label>
+                    </div>
+                </fieldset>
+                <button type="submit" class="btn btn-success">Votar</button>
+            </form>
+        </section>
+        
+        <section id="ubicacion" class="mb-5 p-4 bg-info bg-opacity-10 rounded shadow-sm">
+            <h2 class="text-secondary">Ubicación</h2>
+            <p>Encuéntranos en el corazón de la zona de comidas rápidas de la ciudad. ¡Te esperamos!</p>
+            <div class="ratio ratio-16x9">
+                <iframe src="https://maps.google.com/maps?q=Bogota%20Fast%20Food%20Street&t=&z=13&ie=UTF8&iwloc=&output=embed" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
             </div>
         </section>
 
     </main>
 
-    <footer id="contacto">
-        <p>Contacto: info@fastfoodforfat.com | Teléfono: (555) 123-4567</p>
-        <p>&copy; 2025 Fast Food Street. Todos los derechos reservados.</p>
+    <footer id="contacto" class="bg-dark text-white p-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-1">Contacto: <a href="mailto:info@fastfoodforfat.com" class="text-warning">info@fastfoodforfat.com</a> | Teléfono: (555) 123-4567</p>
+            <p class="mb-0">&copy; 2025 Fast Food Street. Todos los derechos reservados.</p>
+        </div>
     </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
 </body>
 </html>
